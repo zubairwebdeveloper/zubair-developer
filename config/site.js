@@ -60,6 +60,7 @@ export const mainNavigation = [
   { label: "Projects", href: "/projects" },
   { label: "Process", href: "/process" },
   { label: "Testimonials", href: "/testimonials" },
+  { label: "Expertise", href: "/experience" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];

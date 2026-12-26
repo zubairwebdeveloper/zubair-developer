@@ -18,7 +18,7 @@ import { getPublicProfile } from "@/lib/profile/public-profile";
 import { getPlans } from "@/services/pricing.service";
 import { getServices } from "@/services/services.service";
 import { getSiteSettings } from "@/services/settingsService";
-
+import { ExperienceSection } from "@/components/home/ExperienceSection";
 export const revalidate = 60;
 
 export const metadata = {
@@ -112,7 +112,10 @@ export default async function HomePage() {
       {/* ── 6. CapabilitiesBento ─────────────────────────────────────── */}
       <CapabilitiesBento />
 
-      {/* ── 7. FeaturedProjects (hidden if none) ─────────────────────── */}
+      {/* ── 6. Experience ─────────────────────────────────────────── */}
+      <ExperienceSection />
+
+      {/* ── 7. FeaturedProjects ───────────────────────────────────── */}
       <div id="projects" className="scroll-mt-28">
         <FeaturedProjects />
       </div>
